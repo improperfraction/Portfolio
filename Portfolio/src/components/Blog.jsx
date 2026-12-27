@@ -1,9 +1,6 @@
 import { Element } from "react-scroll";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import About from "./experience";
-import FavPune from "../Templates/BlogTemplate";
-import PuneFoodCard from "./BlogCards/PuneFoodCard";
-import ODIDebutCard from "./BlogCards/ODIDebutCard";
+
 import { BlogCardTemplate } from "../Templates/BlogCardTemplate";
 
 
@@ -14,10 +11,9 @@ function Blog() {
             <div>
                 <div className=" bg-black min-h-screen  flex flex-col items-center">
                     <h1 className="text-white font-bold text-2xl lg:text-3xl mt-12 lg:mt-24">Blogs</h1>
-                    <div class="grid lg:grid-cols-3 grid-cols-1 gap-7 mt-8 lg:mt-20">
-                        {/* <PuneFoodCard></PuneFoodCard> */}
+                    <div class="grid lg:grid-cols-2 grid-cols-1 gap-7 mt-8 lg:mt-20">
                         <BlogCardTemplate title="My Favourite Places to Explore in Pune"
-                            imageUrl={"https://sahilk.in/static/9a0ea21db5b4f62a40f2403a31c93a54/a9657/pune-food-sahil-khan.webp"}
+                            imageUrl={"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/23/6d/3c/img20190629124609-largejpg.jpg?w=900&h=900&s=1"} 
                             link={"/blogs/Pune-food-recommendations/"} ></BlogCardTemplate>
                         <BlogCardTemplate title="The best ODI debut of all time"
                             imageUrl={"https://qph.cf2.quoracdn.net/main-qimg-d668082748015850681489f91f0125cd-lq"}

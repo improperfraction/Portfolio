@@ -5,7 +5,7 @@ import BlogTemplate from "../Templates/BlogTemplate";
 function Punefood() {
     return (
         <>
-            <BlogTemplate image="https://sahilk.in/static/9a0ea21db5b4f62a40f2403a31c93a54/a9657/pune-food-sahil-khan.webp" imgtitle="Pune Food"
+            <BlogTemplate image="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/23/6d/3c/img20190629124609-largejpg.jpg?w=900&h=900&s=1" imgtitle="Imarn Tahir"
             title="My favorite places in Pune to eat at and order from" date="Novembar 16, 2025" content={<Punefoodlist />}></BlogTemplate>
         </>
     )
