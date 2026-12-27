@@ -6,7 +6,7 @@ function Punefood() {
     return (
         <>
             <BlogTemplate image="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/23/6d/3c/img20190629124609-largejpg.jpg?w=900&h=900&s=1" imgtitle="Imarn Tahir"
-            title="My favorite places in Pune to eat at and order from" date="Novembar 16, 2025" content={<Punefoodlist />}></BlogTemplate>
+                title="My favorite places in Pune to eat at and order from" date="Novembar 16, 2025" content={<Punefoodlist />}></BlogTemplate>
         </>
     )
 }
@@ -25,7 +25,10 @@ function Punefoodlist() {
         { No: 10, name: "Amritsari", location: "Wakad", description: "Best Punjabi food in Pune(veg)" },
         { No: 11, name: "Savya Rasa", location: "Koregaon Park", description: "Fine-dining Kerala food with fantastic cocktails." },
         { No: 12, name: "Raudra Bhairavi Restaurant", location: "Wakad", description: "Best Tambda-Pandhra Rassa mutton thali" },
-        { No: 13, name: "Toscano, Greedy Man, or Danona’s", location: "Koregaon Park, Baner, Deccan", description: "Try their pizzas." }
+        { No: 13, name: "Toscano, Greedy Man, or Danona’s", location: "Koregaon Park, Baner, Deccan", description: "Try their pizzas." },
+        { No: 14, name: "Kanteshwarm cafe/ Banagalore tiffin room", location: "Nigdi and JM Road respt", description: "Try their Dosas, Ghee podi idli and Filter coffee" },
+        { No: 15, name: "Sakura", location: "Wakad", description: "try their Sushis and Thai curry ramen" }
+
     ];
     return (
         <>
